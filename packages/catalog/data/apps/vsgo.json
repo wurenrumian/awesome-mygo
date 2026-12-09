@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "slug": "vsgo",
+  "name": "VSGO",
+  "author": "wurenrumian",
+  "kind": "native",
+  "platforms": ["win"],
+  "group": "dev",
+  "url": "https://github.com/wurenrumian/vsgo",
+  "repo": "wurenrumian/vsgo",
+  "summary": {
+    "en": "A fast native code editor in Go (MyGo) with local and SSH remote workspaces, LSP and Git.",
+    "zh-CN": "用 Go + MyGo 构建的原生代码编辑器：本地与 SSH 远程工作区、LSP、Git 一体。"
+  },
+  "description": {
+    "en": "VSGO is a native (non-Electron) code editor built with Go and MyGo, with a classic VS Code-style layout. Open a local folder or connect over SSH — files go over SFTP while Git, search and language servers run on the host machine. It ships a command palette, problems and error panels, a settings UI with per-folder overrides, and a full Git workflow. No terminal, by design.",
+    "zh-CN": "VSGO 是一款原生（非 Electron）代码编辑器，用 Go + MyGo 构建，界面遵循经典 VS Code 布局。可打开本地文件夹，也可通过 SSH 连接远程主机：文件走 SFTP，Git、搜索与语言服务器运行在远端。内置命令面板、问题与错误面板、带文件夹级覆盖的设置面板和完整的 Git 工作流；刻意不做内置终端。"
+  },
+  "screenshot": "vsgo.webp",
+  "icon": { "file": "vsgo.webp" },
+  "added": "2026-12-09T14:52:12Z"
+}
