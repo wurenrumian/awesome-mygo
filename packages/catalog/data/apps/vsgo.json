@@ -4,7 +4,7 @@
   "name": "VSGO",
   "author": "wurenrumian",
   "kind": "native",
-  "platforms": ["win"],
+  "platforms": ["win", "linux", "mac"],
   "group": "dev",
   "url": "https://github.com/wurenrumian/vsgo",
   "repo": "wurenrumian/vsgo",
